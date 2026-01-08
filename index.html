@@ -1,0 +1,218 @@
+<html>
+    <head>
+        <title>practice webpage</title>
+        <style>
+            .first-div{
+                background-color: lightblue;
+                height: 200px;
+            }   
+            .second-div{
+                background-color: lightcoral;
+            }
+            .grid{
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 10px;
+
+            }
+            .grey-header{
+                background-color: lightgrey;
+            }
+            textarea{
+                height: 100px;
+            }
+            
+            
+        </style>
+    </head>
+    <body>
+        <h1>tanay</h1>
+        <div class="grid">
+            <!--List section-->
+            <div class="first-div"> 
+                <ol type="I">
+                    <li>Backgroud Skills</li>
+                    <ol type="A">
+                        <li>Unix Commands</li>
+                        <ol type="i">
+                            <li>tanay</li>
+                            <li>mitra</li>
+                        </ol>
+                        <li>Vim Text Editor</li>
+                    </ol>
+                    <li>HTML</li>
+                </ol>
+                <ul>
+                    <li>Nitika</li>
+                    <li>Dhar</li>
+                </ul>
+            </div>
+
+            <!--table section-->
+            <div class="second-div">
+                <table border="1">
+                    <tr>
+                        <td rowspan="2">Year</td>
+                        <td rowspan="2">Quarter</td>
+                        <td colspan="2">Expenses</td>
+                        <td colspan="2">Income</td>
+                    </tr>
+                    <tr>
+                        <td>Quetta</td>
+                        <td>Dubai</td>
+                        <td>Quetta</td>
+                        <td>Dubai</td>
+                    </tr>
+                    <tr>
+                        <td class="grey-header" rowspan="4">2021</td>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>1000</td>
+                        <td>2000</td>
+                        <td>4000</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>1000</td>
+                        <td>2000</td>
+                        <td>4000</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>1000</td>
+                        <td>2000</td>
+                        <td>4000</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>1000</td>
+                        <td>2000</td>
+                        <td>4000</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="4">2022</td>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>1000</td>
+                        <td>2000</td>
+                        <td>4000</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>1000</td>
+                        <td>2000</td>
+                        <td>4000</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>1000</td>
+                        <td>2000</td>
+                        <td>4000</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>1900</td>
+                        <td>1000</td>
+                        <td>2000</td>
+                        <td>4000</td>
+                    </tr>
+                    
+                    
+                    
+                </table>
+
+
+            </div>
+
+            <!--form section-->
+            <div class="first-div"> 
+                <div>
+                    
+                    <form>
+
+                        <label for="fname">First name</label>
+                        <input type="text" id="fname" placeholder="Tanay">
+                        <br><br>
+
+                        <label for="lname">Last name</label>
+                        <input type="text" id="lname" placeholder="Mitra">
+                        <br><br>
+
+                        <label for="pass">Password</label>
+                        <input id="pass" type="password" required>
+                        <br>
+                        <input type="submit" value="send">
+                        <input type="reset" value="reset">
+                    </form>
+
+                    <form>
+                        <fieldset>
+                            <legend><b>Gender</b></legend>
+                            <label for="gender">Male</label>
+                            <input type="radio" id="gender" name="tanay">
+
+                            <label for="gender">Female</label>
+                            <input type="radio" id="gender" name="tanay">
+
+                            <label for="gender">Others</label>
+                            <input type="radio" id="gender" name="tanay">
+                        </fieldset>
+                        
+                    </form>
+
+                    <form>
+                        <fieldset>
+                            <legend>Programming Skill</legend>
+                            <label for="Java">Java</label>
+                            <input type="checkbox" id="Java">
+
+                            <label for="HTML">HTML</label>
+                            <input type="checkbox" id="HTML">
+
+                            <label for="C++">C++</label>
+                            <input type="C++" id="C++">
+                        </fieldset>
+                        
+                        <fieldset>
+                            <legend>Fruit</legend>
+                            <label for="fruit">choose a fruit</label>
+                            <select name="fruit" id="">
+                                <option value="">Apple</option>
+                                <option value="">Banana</option>
+                                <option value="">Mango</option>
+                                <option value="">Pomegranate</option>
+                            </select>
+                        </fieldset>
+
+                        <textarea name="" id="" placeholder="Enter your comments here"></textarea>
+                        <input type="submit" value="send">
+                        <input type="submit" value="reset">
+                    </form>
+                </div>
+
+
+            </div>
+
+            <!--Mapping co-ordinates with an image-->
+            <div class="second-div">
+                <img class="solar-system" src="Screenshot 2026-01-08 at 7.07.15 PM.png" alt="solar-system" usemap="#image-map">
+                <map name="image-map">
+                    <area  title="Venus" href="venus.html" coords="270,298,31" shape="circle">
+                    <area shape="circle" coords="587,293,75" href="Jupiter.html" alt="Jupiter">
+                </map>
+            </div>
+
+
+
+
+            
+        </div>
+    </body>
+</html>
+
+

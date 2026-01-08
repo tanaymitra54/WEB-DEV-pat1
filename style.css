@@ -1,0 +1,39 @@
+.first-div{
+    background-color : lightblue;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+}
+
+.second-div{
+    background-color : lightpink;
+    height: 200px;
+    flex-direction: column;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    column-gap: 20px;
+    row-gap: 20px;
+    text-align: center;
+    background-color: lightgrey;
+}
+
+.subscribe{
+    background-color: rgb(228, 105, 105);
+    text-align: center;
+    height:40px;
+    color:white;
+    border-radius: 10px;
+    box-shadow: 0 10px 8px black(0,0,0,0.9);
+    font-family: cosmicsans-ms;
+   
+}
+
