@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Media Display Using Iframe</title>
+    <style>
+        body { margin: 0; font-family: Arial; }
+        iframe { border: none; }
+        .header { height: 15vh; width: 100%; }
+        .footer { height: 10vh; width: 100%; }
+        .middle { display: flex; height: 75vh; }
+        .nav { width: 20%; }
+        .main { width: 60%; }
+        .aside { width: 20%; }
+    </style>
+</head>
+
+<body>
+
+<iframe src="header.html" class="header"></iframe>
+
+<div class="middle">
+    <iframe src="nav.html" class="nav"></iframe>
+    <iframe src="media.html" class="main" name="mainFrame"></iframe>
+    <iframe src="aside.html" class="aside"></iframe>
+</div>
+
+<iframe src="footer.html" class="footer"></iframe>
+
+</body>
+</html>

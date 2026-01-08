@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Media Content</title>
+</head>
+
+<body style="padding:20px;">
+
+<h2>Media</h2>
+
+<h3>Audio</h3>
+<audio controls>
+    <source src="sample.mp3" type="audio/mpeg">
+    Your browser does not support audio.
+</audio>
+
+<h3>Video</h3>
+<video controls width="300">
+    <source src="sample.mp4" type="video/mp4">
+    Your browser does not support video.
+</video>
+
+<h3>SVG (Using Iframe)</h3>
+<iframe src="house.svg" width="350" height="400"></iframe>
+
+<h3>Canvas</h3>
+<canvas id="myCanvas" width="300" height="200" style="border:1px solid black;"></canvas>
+
+<script>
+    const c = document.getElementById("myCanvas");
+    const ctx = c.getContext("2d");
+
+    ctx.fillStyle = "yellow";
+    ctx.beginPath();
+    ctx.arc(150, 100, 50, 0, Math.PI * 2);
+    ctx.fill();
+</script>
+
+</body>
+</html>

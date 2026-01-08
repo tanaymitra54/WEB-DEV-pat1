@@ -1,0 +1,24 @@
+<svg width="300" height="350" xmlns="http://www.w3.org/2000/svg">
+
+    <!-- Roof -->
+    <polygon points="150,20 50,120 250,120" fill="darkred" stroke="black" />
+
+    <!-- House body -->
+    <rect x="70" y="120" width="160" height="160" fill="saddlebrown" stroke="black"/>
+
+    <!-- Door -->
+    <rect x="135" y="190" width="30" height="90" fill="#654321"/>
+
+    <!-- Windows -->
+    <rect x="90" y="150" width="30" height="30" fill="lightblue"/>
+    <rect x="180" y="150" width="30" height="30" fill="lightblue"/>
+
+    <!-- Moon -->
+    <circle cx="240" cy="50" r="20" fill="lightyellow"/>
+    <circle cx="248" cy="45" r="18" fill="white"/>
+
+    <!-- Star -->
+    <polygon points="200,40 205,55 220,55 208,65 212,80
+                     200,70 188,80 192,65 180,55 195,55"
+             fill="gold"/>
+</svg>
